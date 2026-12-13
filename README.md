@@ -66,3 +66,4 @@ The default mic mix favors the close signal. Open the mixer and raise the tree a
 Berlin Woodwinds is a product of Orchestral Tools. All trademarks and sample content belong to their respective owners. This page describes the Windows plugin interface only.
 
 <!-- m:10fb93a724 -->
+
